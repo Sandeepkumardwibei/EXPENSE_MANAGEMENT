@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="mode-buttons">
+        <button id="darkBtn">🌙 Dark</button>
+        <button id="lightBtn">☀ Bright</button>
+    </div>
+
+    <div class="container">
+        <h1>Expense Tracker</h1>
+
+        <h2 id="balance">Balance: ₹10800</h2>
+
+        <div class="summary">
+            <div>
+                <h3>Income</h3>
+                <p id="income">₹10800</p>
+            </div>
+            <div>
+                <h3>Expense</h3>
+                <p id="expense">₹0</p>
+            </div>
+        </div>
+
+        <form id="form">
+            <input id="text" placeholder="Description" required>
+
+            <input id="amount" type="number" placeholder="Amount" required>
+
+            <!-- NEW OPTION -->
+            <select id="type" required>
+                <option value="">Select Type</option>
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+
+            <button>Add</button>
+        </form>
+
+        <div class="quotes">
+            💡 “A budget is telling your money where to go instead of wondering where it went.”
+        </div>
+
+        <ul id="list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
